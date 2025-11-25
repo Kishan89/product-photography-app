@@ -17,7 +17,7 @@ https://github.com/Kishan89/product-photography-app
 
 **Expo Preview Link (Instant Testing):**
 ```
-https://expo.dev/preview/update?message=updated+code+and+removed+unnecessary+files&updateRuntimeVersion=1.0.0&createdAt=2025-11-25T16%3A30%3A44.760Z&slug=exp&projectId=6a84b269-e83d-41ed-aaeb-05822a774cbb&group=fe1a17ef-018b-4eb1-ad74-b4f7c24bf3d3
+https://expo.dev/preview/update?message=updated+readme&updateRuntimeVersion=1.0.0&createdAt=2025-11-25T16%3A53%3A34.821Z&slug=exp&projectId=6a84b269-e83d-41ed-aaeb-05822a774cbb&group=6d99f791-45c4-4611-b050-78eee12ec02c
 ```
 
 ### How to Test:

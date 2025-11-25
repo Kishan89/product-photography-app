@@ -1,50 +1,74 @@
-# Welcome to your Expo app 👋
+# 📸 Product Photography App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native mobile application built with Expo and TypeScript that recreates the Product Photography – Generate screen from Figma design.
 
-## Get started
+## 🚀 Setup Instructions
 
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+1. **Install dependencies**
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. **Start the app**
+```bash
+npx expo start
+```
 
-## Learn more
+3. **Run on device**
+   - Scan QR code with Expo Go app
+   - Download: [iOS](https://apps.apple.com/app/expo-go/id982107779) | [Android](https://play.google.com/store/apps/details?id=host.exp.exponent)
 
-To learn more about developing your project with Expo, look at the following resources:
+## 📱 Features
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- Header with back button, title, and profile image
+- Tab navigation (Home, Videos, Photography, In Action, Commercial)
+- Search bar for template keywords
+- Prompt input for scene description
+- Template suggestions grid (3 columns)
+- Monochrome templates grid (3 columns)
+- Single template selection with green checkmark
+- Smooth scrolling
+- Dark theme UI
 
-## Join the community
+## 🛠️ Tech Stack
 
-Join our community of developers creating universal apps.
+- **Expo** (~54.0.25)
+- **React Native** (0.81.5)
+- **TypeScript** (~5.9.2)
+- **Expo Router** (~6.0.15)
+- **@expo/vector-icons** (^15.0.3)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📁 Project Structure
+
+```
+app/
+  ├── _layout.tsx    # Root layout
+  └── index.tsx      # Main screen
+data/
+  └── mockData.ts    # Mock templates
+types/
+  └── index.ts       # TypeScript types
+```
+
+## 📝 Mock Data Structure
+
+```typescript
+{
+  id: string;
+  image: string;
+  category: string;
+  isSelected: boolean;
+}
+```
+
+## 🎨 Design
+
+- Figma design implemented with exact dimensions
+- Dark theme with precise color palette
+- Pixel-perfect spacing and alignment
+
+---
+
+**Assignment**: React Native UI Implementation  
+**Framework**: Expo + TypeScript  
+**Data**: Mock only (no backend)

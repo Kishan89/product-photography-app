@@ -43,6 +43,19 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "6a84b269-e83d-41ed-aaeb-05822a774cbb"
+      }
+    },
+    "owner": "kishan89",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/6a84b269-e83d-41ed-aaeb-05822a774cbb"
     }
   }
 }
